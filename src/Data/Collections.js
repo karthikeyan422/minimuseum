@@ -1,12 +1,11 @@
-
-const collections = [
+const Collections = [
   {
     slug: "vintage-cars",
     name: "Vintage Cars",
     category: "AUTOMOBILE HISTORY",
     wiki: "Antique car",
     image: "photo-1492144534655-ae79c964c9d7",
-    year: "1880s – Present"
+    year: "1880s – Present",
   },
   {
     slug: "ancient-statues",
@@ -14,7 +13,7 @@ const collections = [
     category: "SCULPTURE",
     wiki: "Ancient Greek sculpture",
     image: "photo-1561214115-f2f134cc4912",
-    year: "Ancient Era"
+    year: "Ancient Era",
   },
   {
     slug: "dinosaurs",
@@ -22,7 +21,7 @@ const collections = [
     category: "PREHISTORIC WORLD",
     wiki: "Dinosaur",
     image: "photo-1525877442103-5ddb2089b2bb",
-    year: "230 – 66 Million Years Ago"
+    year: "230 – 66 Million Years Ago",
   },
   {
     slug: "ancient-civilizations",
@@ -30,7 +29,7 @@ const collections = [
     category: "ANCIENT HISTORY",
     wiki: "Ancient Egypt",
     image: "photo-1539650116574-75c0c6d73f6e",
-    year: "Ancient Era"
+    year: "Ancient Era",
   },
   {
     slug: "fossils",
@@ -38,7 +37,7 @@ const collections = [
     category: "NATURAL HISTORY",
     wiki: "Fossil",
     image: "photo-1564053489984-317bbd824340",
-    year: "Millions of Years"
+    year: "Millions of Years",
   },
   {
     slug: "diamonds-gems",
@@ -46,7 +45,7 @@ const collections = [
     category: "PRECIOUS TREASURES",
     wiki: "Gemstone",
     image: "photo-1617038220319-276d3cfab638",
-    year: "Ancient to Modern"
+    year: "Ancient to Modern",
   },
   {
     slug: "aircraft",
@@ -54,7 +53,7 @@ const collections = [
     category: "AVIATION HISTORY",
     wiki: "History of aviation",
     image: "photo-1474302770737-173ee21bab63",
-    year: "1903 – Present"
+    year: "1903 – Present",
   },
   {
     slug: "space-astronomy",
@@ -62,7 +61,7 @@ const collections = [
     category: "UNIVERSE",
     wiki: "Astronomy",
     image: "photo-1446776811953-b23d57bd21aa",
-    year: "Beyond Time"
+    year: "Beyond Time",
   },
   {
     slug: "ancient-coins",
@@ -70,7 +69,7 @@ const collections = [
     category: "HISTORICAL CURRENCY",
     wiki: "Ancient Greek coinage",
     image: "photo-1639762681485-074b7f938ba0",
-    year: "600 BC Onwards"
+    year: "600 BC Onwards",
   },
   {
     slug: "royal-treasures",
@@ -78,7 +77,7 @@ const collections = [
     category: "ROYAL HERITAGE",
     wiki: "Crown jewels",
     image: "photo-1577083552431-6e5fd01aa342",
-    year: "Royal History"
+    year: "Royal History",
   },
   {
     slug: "historical-armour",
@@ -86,7 +85,7 @@ const collections = [
     category: "HISTORICAL ARTIFACTS",
     wiki: "History of armour",
     image: "photo-1590736969955-71cc94901144",
-    year: "Medieval Era"
+    year: "Medieval Era",
   },
   {
     slug: "monuments",
@@ -94,7 +93,7 @@ const collections = [
     category: "WORLD HERITAGE",
     wiki: "Monument",
     image: "photo-1564399579883-451a5d44ec08",
-    year: "Ancient Era"
+    year: "Ancient Era",
   },
   {
     slug: "wildlife",
@@ -102,7 +101,7 @@ const collections = [
     category: "NATURAL WORLD",
     wiki: "Wildlife",
     image: "photo-1516026672322-bc52d61a55d5",
-    year: "Living History"
+    year: "Living History",
   },
   {
     slug: "ancient-pottery",
@@ -110,7 +109,7 @@ const collections = [
     category: "TRADITIONAL CRAFTS",
     wiki: "Pottery",
     image: "photo-1578749556568-bc2c40e68b61",
-    year: "Ancient Era"
+    year: "Ancient Era",
   },
   {
     slug: "paintings-art",
@@ -118,8 +117,8 @@ const collections = [
     category: "FINE ART",
     wiki: "Painting",
     image: "photo-1579783902614-a3fb3927b6a5",
-    year: "Renaissance to Modern"
-  }
+    year: "Renaissance to Modern",
+  },
 ];
 
-export default collections;
+export default Collections;

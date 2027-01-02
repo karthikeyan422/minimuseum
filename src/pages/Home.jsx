@@ -1,392 +1,174 @@
-
-import React from "react";
+﻿
 import { Link } from "react-router-dom";
-import collections from "../Data/Collections";
-
+import collections from "../museumData";
+ 
+const links = [
+  ["home", "Home"],
+  ["collections", "Collections"],
+  ["exhibition", "Exhibition"],
+  ["about", "About"],
+  ["visit", "Visit Us"],
+];
+ 
+const label = "mb-5 text-xs tracking-[5px] text-amber-400";
+const button =
+  "mt-9 inline-block bg-amber-400 px-8 py-4 text-xs font-semibold tracking-widest text-black transition hover:bg-white";
+ 
 function Home() {
-    return (
-        <div className="bg-[#080808] text-white min-h-screen overflow-hidden">
-
-            {/* NAVBAR */}
-            <nav className="fixed top-0 left-0 z-50 w-full
-        flex items-center justify-between px-6 md:px-16 py-6
-        bg-black/70 backdrop-blur-xl border-b border-white/10">
-
-                <Link to="/home"
-                    className="font-serif text-2xl tracking-widest">
-                    MUSEUM<span className="text-amber-400">.</span>
-                </Link>
-
-                <div className="hidden lg:flex items-center gap-9
-          text-[11px] tracking-[3px] text-gray-300">
-                    <a href="#home" className="hover:text-amber-400">HOME</a>
-                    <a href="#collection" className="hover:text-amber-400">COLLECTION</a>
-                    <a href="#artists" className="hover:text-amber-400">ARTISTS</a>
-                    <a href="#events" className="hover:text-amber-400">EVENTS</a>
-                    <a href="#visit" className="hover:text-amber-400">VISIT</a>
-                </div>
-
-                <Link to="/login"
-                    className="border border-white/30 px-5 py-3 text-xs
-          tracking-widest hover:bg-white hover:text-black transition">
-                    LOGOUT ↗
-                </Link>
-            </nav>
-
-            {/* HERO */}
-            <section id="home"
-                className="relative min-h-screen flex items-center
-        bg-cover bg-center"
-                style={{
-                    backgroundImage:
-                        "linear-gradient(90deg, rgba(0,0,0,.82), rgba(0,0,0,.15)), url('/images/ancient-museum.png')"
-                }}>
-
-                <div className="absolute inset-0 bg-black/10"></div>
-
-                <div className="relative z-10 px-8 md:px-24 pt-24
-          max-w-5xl">
-
-                    <p className="text-amber-400 text-xs tracking-[6px] mb-8">
-                        A JOURNEY THROUGH HISTORY
-                    </p>
-
-                    <h1 className="font-serif text-6xl sm:text-7xl
-            md:text-9xl leading-[.95]">
-                        Museum
-                        <br />
-                        <span className="italic ml-8 md:ml-20">
-                            of Ancient
-                        </span>
-                        <br />
-                        <span className="ml-20 md:ml-48">
-                            Art.
-                        </span>
-                    </h1>
-
-                    <p className="text-gray-300 mt-10 max-w-md
-            leading-8 text-sm md:text-base">
-                        Discover extraordinary masterpieces, explore ancient
-                        civilizations and experience the beauty of human creativity.
-                    </p>
-
-                    <a href="#collection"
-                        className="inline-block mt-9 bg-amber-500 text-black
-            px-9 py-4 text-xs tracking-[3px] font-semibold
-            hover:bg-white transition">
-                        EXPLORE COLLECTION ↗
-                    </a>
-                </div>
-
-                <div className="absolute bottom-8 left-8 md:left-16
-          text-xs tracking-[4px] text-gray-400">
-                    ART • CULTURE • HISTORY
-                </div>
-
-                <a href="#collection"
-                    className="absolute bottom-8 right-8 z-20
-          border border-white/40 rounded-full px-5 py-3
-          text-xs tracking-widest hover:bg-white hover:text-black
-          transition">
-                    DISCOVER ↓
-                </a>
-            </section>
-
-            {/* INTRODUCTION */}
-            <section className="py-28 px-8 md:px-24
-        grid md:grid-cols-2 gap-14 items-center">
-
-                <div>
-                    <p className="text-amber-400 tracking-[5px] text-xs mb-6">
-                        WELCOME TO OUR WORLD
-                    </p>
-
-                    <h2 className="font-serif text-5xl md:text-7xl
-            leading-tight">
-                        Where History
-                        <br />
-                        Meets <i>Art.</i>
-                    </h2>
-
-                    <p className="text-gray-400 leading-8 mt-8 max-w-lg">
-                        Every artwork has a story. Every sculpture holds a memory.
-                        Our museum celebrates the creativity, culture and history
-                        that connect generations.
-                    </p>
-
-                    <a href="#visit"
-                        className="inline-block mt-8 border-b border-amber-400
-            pb-3 text-sm tracking-widest hover:text-amber-400">
-                        DISCOVER OUR MUSEUM ↗
-                    </a>
-                </div>
-
-                <div className="relative">
-                    <img
-                        src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=1000"
-                        alt="Museum artwork"
-                        className="w-full h-[420px] object-cover"
-                    />
-                    <p className="text-xs tracking-[4px] text-gray-500 mt-4">
-                        PRESERVING ART THROUGH GENERATIONS
-                    </p>
-                </div>
-            </section>
-
-            {/* COLLECTIONS - 15 ITEMS */}
-            <section id="collection"
-               <Link to={`/collection/${item.slug}`}key={item.slug} className="group cursor-pointer block"></Link>
-             
-      </section >
-
-        {/* FEATURED EXHIBITION */ }
-        < section className = "relative min-h-[600px] flex items-center
-    bg - cover bg - center px - 8 md: px - 24"
-    style = {{
-        backgroundImage:
-        "linear-gradient(90deg, #000 0%, rgba(0,0,0,.8) 45%, rgba(0,0,0,.2)), url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=1600')"
-    }
-}>
-
-    <div className="max-w-xl py-24">
-        <p className="text-amber-400 text-xs tracking-[5px]">
-            FEATURED EXHIBITION
-        </p>
-
-        <h2 className="font-serif text-5xl md:text-7xl
-            leading-tight mt-7">
-            Eternal
+  return (
+    <div className="min-h-screen bg-[#090909] text-white">
+      {/* NAVBAR */}
+      <nav className="fixed top-0 left-0 z-50 w-full border-b border-white/10 bg-black/70 backdrop-blur-lg">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+          <Link to="/home" className="font-serif text-2xl tracking-[4px]">
+            MUSEUM<span className="text-amber-400">.</span>
+          </Link>
+ 
+          <div className="hidden gap-8 text-sm text-gray-300 md:flex">
+            {links.map(([id, text]) => (
+              <a key={id} href={`#${id}`} className="hover:text-amber-400">
+                {text}
+              </a>
+            ))}
+          </div>
+ 
+          <a href="#collections" className="border border-amber-400 px-5 py-2 text-xs tracking-widest text-amber-400 hover:bg-amber-400 hover:text-black">
+            EXPLORE
+          </a>
+        </div>
+      </nav>
+ 
+      {/* HERO */}
+      <section
+        id="home"
+        className="relative flex min-h-screen items-center bg-cover bg-center"
+        style={{
+          backgroundImage:
+            "linear-gradient(to right, rgba(0,0,0,0.85), rgba(0,0,0,0.25)), url('/images/ancient-museum.png')",
+        }}
+      >
+        <div className="mx-auto w-full max-w-7xl px-6 pt-20">
+          <p className={label}>A JOURNEY THROUGH TIME</p>
+          <h1 className="max-w-4xl font-serif text-5xl leading-tight md:text-7xl">
+            Discover The
             <br />
-            Harmony.
-        </h2>
-
-        <p className="text-gray-300 leading-8 mt-7">
-            Experience the extraordinary beauty of ancient
-            masterpieces and discover the stories behind
-            timeless artistic creations.
-        </p>
-
-        <a href="#events"
-            className="inline-block mt-9 border border-white/50
-            px-8 py-4 text-xs tracking-widest
-            hover:bg-white hover:text-black transition">
-            DISCOVER EXHIBITION ↗
-        </a>
-    </div>
-      </section >
-
-    {/* ARTISTS */ }
-    < section id = "artists" className = "py-28 px-8 md:px-24" >
-
-        <p className="text-amber-400 text-xs tracking-[5px] mb-5">
-          THE CREATIVE MINDS
-        </p>
-
-        <div className="flex flex-col md:flex-row
-          md:justify-between md:items-end gap-5 mb-14">
-
-          <h2 className="font-serif text-5xl md:text-7xl">
-            Legendary Artists
-          </h2>
-
-          <p className="text-gray-500 text-sm max-w-sm leading-7">
-            Celebrating the visionaries whose creativity
-            shaped the history of art.
+            <span className="text-amber-400">Extraordinary</span>
+            <br />
+            World Of History.
+          </h1>
+          <p className="mt-7 max-w-xl leading-8 text-gray-300">
+            Explore extraordinary treasures, ancient civilizations, rare
+            discoveries and remarkable creations from across the world.
           </p>
+          <a href="#collections" className={button}>EXPLORE COLLECTIONS →</a>
         </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
-
-          {[
-            ["Leonardo da Vinci", "MASTER OF RENAISSANCE",
-              "photo-1579783900882-c0d3dad7b119"],
-            ["Michelangelo", "MASTER SCULPTOR",
-              "photo-1561214115-f2f134cc4912"],
-            ["Vincent van Gogh", "POST-IMPRESSIONIST",
-              "photo-1578301978693-85fa9c0320b9"]
-          ].map((artist) => (
-            <div key={artist[0]} className="group">
-              <img
-                src={`https://images.unsplash.com/${artist[2]}?w=800`}
-                alt={artist[0]}
-                className="w-full h-[350px] object-cover
-                grayscale group-hover:grayscale-0 transition duration-700"
-              />
-              <p className="text-amber-400 text-[10px]
-                tracking-[3px] mt-6">
-                {artist[1]}
-              </p>
-              <h3 className="font-serif text-2xl mt-3">
-                {artist[0]}
-              </h3>
-            </div>
-          ))}
-
-        </div>
-      </section >
-
-    {/* EVENTS */ }
-    < section id = "events" className = "bg-[#111] py-28 px-8 md:px-24" >
-
-        <p className="text-amber-400 text-xs tracking-[5px] mb-5">
-          WHAT'S HAPPENING
-        </p>
-
-        <h2 className="font-serif text-5xl md:text-7xl mb-16">
-          Museum Events
-        </h2>
-
-        <div className="border-t border-white/20">
-
-          {[
-            ["01", "Ancient Art Exhibition",
-              "Explore the beauty of ancient masterpieces.",
-              "ART EXHIBITION"],
-            ["02", "The World of Sculptures",
-              "A closer look at timeless sculptural art.",
-              "SPECIAL SHOWCASE"],
-            ["03", "History & Culture Evening",
-              "An inspiring celebration of art and heritage.",
-              "CULTURAL EVENT"]
-          ].map((event) => (
-            <div key={event[0]}
-              className="grid md:grid-cols-[80px_1fr_200px]
-              gap-5 items-center py-9 border-b border-white/20
-              group">
-
-              <span className="text-gray-500 text-sm">
-                {event[0]}
-              </span>
-
-              <div>
-                <h3 className="font-serif text-2xl md:text-3xl
-                  group-hover:text-amber-400 transition">
-                  {event[1]}
-                </h3>
-                <p className="text-gray-500 text-sm mt-3">
-                  {event[2]}
-                </p>
-              </div>
-
-              <p className="text-amber-400 text-xs tracking-widest">
-                {event[3]}
-              </p>
-
-            </div>
-          ))}
-
-        </div>
-      </section >
-
-    {/* VISIT */ }
-    < section id = "visit"
-className = "py-28 px-8 md:px-24 text-center" >
-
-        <p className="text-amber-400 text-xs tracking-[5px] mb-6">
-          YOUR JOURNEY STARTS HERE
-        </p>
-
-        <h2 className="font-serif text-5xl md:text-8xl
-          leading-tight">
-          Experience Art.
+      </section>
+ 
+      {/* ABOUT */}
+      <section id="about" className="px-6 py-24 text-center">
+        <p className={label}>WELCOME TO OUR WORLD</p>
+        <h2 className="font-serif text-4xl md:text-5xl">
+          More Than A Museum.
           <br />
-          <i>Experience History.</i>
+          <span className="text-amber-400">A World Of Discovery.</span>
         </h2>
-
-        <p className="text-gray-400 max-w-lg mx-auto
-          leading-8 mt-8">
-          Step inside and discover a world of imagination,
-          extraordinary stories and timeless beauty.
+        <p className="mx-auto mt-8 max-w-3xl leading-8 text-gray-400">
+          From vintage automobiles to ancient statues, rare diamonds,
+          prehistoric fossils and the wonders of space, discover the stories
+          behind the objects that shaped our world.
         </p>
-
-        <a href="#home"
-          className="inline-block mt-10 bg-amber-500 text-black
-          px-10 py-4 text-xs tracking-[3px] font-semibold
-          hover:bg-white transition">
-          BACK TO TOP ↑
-        </a>
-
-      </section >
-
-    {/* PREMIUM FOOTER */ }
-    < footer className = "bg-[#050505] border-t border-white/10
-px - 8 md: px - 20 pt - 20 pb - 8">
-
-    < div className = "grid grid-cols-1 sm:grid-cols-2
-lg: grid - cols - 4 gap - 14 pb - 16">
-
-    < div >
-            <h2 className="font-serif text-3xl tracking-widest">
-              MUSEUM<span className="text-amber-400">.</span>
+      </section>
+ 
+      {/* COLLECTIONS */}
+      <section id="collections" className="bg-[#101010] px-6 py-24">
+        <h2 className="mb-14 text-center font-serif text-4xl md:text-5xl">
+          Our <span className="text-amber-400">Collections.</span>
+        </h2>
+ 
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {collections.map((item) => (
+            <Link to={`/collection/${item.slug}`} key={item.slug} className="group block">
+              <div className="overflow-hidden border border-white/10">
+                <img
+                  src={`https://images.unsplash.com/${item.image}?auto=format&fit=crop&w=900&q=85`}
+                  alt={item.name}
+                  className="h-64 w-full object-cover transition duration-700 group-hover:scale-110"
+                />
+              </div>
+              <h3 className="mt-5 font-serif text-xl group-hover:text-amber-400">
+                {item.name}
+              </h3>
+              <p className="mt-3 text-xs tracking-widest text-gray-500">DISCOVER MORE →</p>
+            </Link>
+          ))}
+        </div>
+      </section>
+ 
+      {/* EXHIBITION */}
+      <section id="exhibition" className="px-6 py-24">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 md:grid-cols-2">
+          <img
+            src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1200&q=85"
+            alt="Museum art exhibition"
+            className="h-[450px] w-full object-cover"
+          />
+          <div>
+            <p className={label}>FEATURED EXPERIENCE</p>
+            <h2 className="font-serif text-4xl md:text-5xl">
+              Every Object
+              <br />
+              Has A Story.
             </h2>
-
-            <p className="text-gray-500 text-sm leading-7 mt-6
-              max-w-xs">
-              Celebrating the beauty of art, culture and history.
-              Discover the stories that connect our past and future.
+            <p className="mt-7 leading-8 text-gray-400">
+              Behind every discovery is a story of people, creativity,
+              technology and history.
             </p>
-          </div >
-
-          <div>
-            <h3 className="text-xs tracking-[3px] text-amber-400 mb-7">
-              EXPLORE
-            </h3>
-            <div className="flex flex-col gap-4 text-sm text-gray-400">
-              <a href="#home" className="hover:text-white">Home</a>
-              <a href="#collection" className="hover:text-white">Collections</a>
-              <a href="#artists" className="hover:text-white">Artists</a>
-              <a href="#events" className="hover:text-white">Events</a>
-            </div>
+            <a href="#collections" className={button}>DISCOVER MORE →</a>
           </div>
-
-          <div>
-            <h3 className="text-xs tracking-[3px] text-amber-400 mb-7">
-              INFORMATION
-            </h3>
-            <div className="flex flex-col gap-4 text-sm text-gray-400">
-              <a href="#visit" className="hover:text-white">Visit Museum</a>
-              <a href="#visit" className="hover:text-white">Opening Hours</a>
-              <a href="#visit" className="hover:text-white">About Us</a>
-              <a href="#visit" className="hover:text-white">Contact</a>
-            </div>
+        </div>
+      </section>
+ 
+      {/* HIGHLIGHTS */}
+      <section className="grid gap-12 border-y border-white/10 bg-[#101010] px-6 py-20 text-center md:grid-cols-3">
+        {[
+          ["15", "UNIQUE COLLECTIONS"],
+          ["1000+", "STORIES TO DISCOVER"],
+          ["∞", "WONDERS TO EXPLORE"],
+        ].map(([number, text]) => (
+          <div key={text}>
+            <h3 className="font-serif text-4xl text-amber-400">{number}</h3>
+            <p className="mt-3 text-xs tracking-[3px] text-gray-400">{text}</p>
           </div>
-
-          <div>
-            <h3 className="text-xs tracking-[3px] text-amber-400 mb-7">
-              STAY CONNECTED
-            </h3>
-
-            <p className="text-gray-500 text-sm leading-7">
-              Discover more stories, exhibitions and artistic
-              inspiration.
-            </p>
-
-            <div className="flex gap-5 mt-6 text-sm text-gray-400">
-              <a href="#home" className="hover:text-amber-400">Instagram</a>
-              <a href="#home" className="hover:text-amber-400">Facebook</a>
-            </div>
-          </div>
-
-        </div >
-
-    <div className="border-t border-white/10 pt-8
-          flex flex-col md:flex-row justify-between gap-5
-          text-xs text-gray-500 tracking-wider">
-
-        <p>© 2026 MUSEUM. ALL RIGHTS RESERVED.</p>
-
-        <p>ART IS TIMELESS. HISTORY IS FOREVER.</p>
-
-        <a href="#home" className="hover:text-amber-400">
-            BACK TO TOP ↑
-        </a>
-
+        ))}
+      </section>
+ 
+      {/* VISIT */}
+      <section id="visit" className="px-6 py-24 text-center">
+        <p className={label}>YOUR JOURNEY STARTS HERE</p>
+        <h2 className="font-serif text-4xl md:text-5xl">
+          Step Into The World
+          <br />
+          Of <span className="text-amber-400">Wonder.</span>
+        </h2>
+        <a href="#collections" className={button}>START EXPLORING →</a>
+      </section>
+ 
+      {/* FOOTER */}
+      <footer className="border-t border-white/10 px-6 py-10 text-center">
+        <h2 className="font-serif text-2xl tracking-[4px]">
+          MUSEUM<span className="text-amber-400">.</span>
+        </h2>
+        <div className="mt-6 flex flex-wrap justify-center gap-6 text-sm text-gray-400">
+          {links.map(([id, text]) => (
+            <a key={id} href={`#${id}`} className="hover:text-amber-400">
+              {text}
+            </a>
+          ))}
+        </div>
+        <p className="mt-6 text-xs text-gray-600">© 2026 MUSEUM. All Rights Reserved.</p>
+      </footer>
     </div>
-
-      </footer >
-
-    </div >
   );
 }
-
+ 
 export default Home;
